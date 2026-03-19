@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Dictionary</title>
+
+<style>
+
+body{
+    background:#121212;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+}
+
+table{
+    margin:auto;
+    border-collapse:collapse;
+    width:80%;
+}
+
+td, th{
+    border:1px solid #444;
+    padding:8px;
+}
+
+th{
+    background:#333;
+}
+
+tr:nth-child(even){
+    background:#1f1f1f;
+}
+
+button{
+    padding:10px;
+    margin:10px;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<h1>Saved Words</h1>
+
+<button onclick="location.href='/'">
+Back
+</button>
+
+<table>
+
+<tr>
+<th>Word</th>
+<th>Meaning</th>
+<th>Synonym</th>
+</tr>
+
+{% for w in words %}
+
+<tr>
+<td>{{w.word}}</td>
+<td>{{w.meaning}}</td>
+<td>{{w.synonym}}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+
+</html>

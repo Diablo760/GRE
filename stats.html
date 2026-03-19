@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>GRE Progress</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+body{
+background:#121212;
+color:white;
+font-family:Arial;
+text-align:center;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>GRE Flashcard Progress</h1>
+
+<canvas id="progressChart" width="400" height="200"></canvas>
+
+<script>
+
+const ctx = document.getElementById('progressChart');
+
+new Chart(ctx, {
+    type: 'bar',
+    data: {
+        labels: ['Remembered', 'Forgot'],
+        datasets: [{
+            label: 'Attempts',
+            data: [{{known}}, {{again}}],
+        }]
+    }
+});
+
+</script>
+
+</body>
+</html>

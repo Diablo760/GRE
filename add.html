@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Add GRE Word</title>
+
+<style>
+body{
+font-family: Arial;
+background:#121212;
+color:white;
+text-align:center;
+margin-top:40px;
+}
+
+input, textarea{
+width:60%;
+padding:10px;
+margin:10px;
+font-size:16px;
+}
+
+button{
+padding:10px 20px;
+font-size:16px;
+margin-top:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Add New Word</h1>
+
+<form method="POST">
+
+<input name="word" placeholder="Word" required><br>
+
+<textarea name="meaning" placeholder="Meaning"></textarea><br>
+
+<input name="synonym" placeholder="Synonym"><br>
+
+<textarea name="synonym_note" placeholder="Synonym difference"></textarea><br>
+
+<textarea name="memory_tip" placeholder="Memory tip"></textarea><br>
+
+<textarea name="example" placeholder="Example sentence"></textarea><br>
+
+<button type="submit">Save Word</button>
+
+</form>
+
+</body>
+
+</html>

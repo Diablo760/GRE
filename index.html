@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>GRE Flashcards</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    background:#121212;
+    color:white;
+    text-align:center;
+    margin-top:60px;
+}
+
+/* Flashcard */
+
+.card{
+    background:#1f1f1f;
+    border-radius:14px;
+    padding:60px;
+    font-size:52px;
+    font-weight:bold;
+    width:600px;
+    margin:40px auto;
+    box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* info sections */
+
+.section{
+    margin:20px;
+    font-size:22px;
+}
+
+/* buttons */
+
+button{
+    padding:12px 20px;
+    margin:8px;
+    font-size:16px;
+    border-radius:8px;
+    border:none;
+}
+
+/* groups */
+
+.reveal-group{
+    margin-top:20px;
+}
+
+.answer-group{
+    margin-top:40px;
+}
+
+.utility-group{
+    margin-top:40px;
+}
+
+/* colors */
+
+.reveal{
+    background:#444;
+    color:white;
+}
+
+.good{
+    background:#2ecc71;
+}
+
+.again{
+    background:#e74c3c;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<!-- WORD CARD -->
+
+<div class="card">
+{{word.word}}
+</div>
+
+
+<!-- INFORMATION SECTIONS -->
+
+<div class="section" id="meaning" style="display:none">
+<b>Meaning:</b> {{word.meaning}}
+</div>
+
+<div class="section" id="memory" style="display:none">
+<b>Memory Tip:</b> {{word.memory_tip}}
+</div>
+
+<div class="section" id="synonym" style="display:none">
+<b>Synonym:</b> {{word.synonym}} <br>
+<i>{{word.synonym_note}}</i>
+</div>
+
+<div class="section" id="example" style="display:none">
+<b>Example:</b> {{word.example}}
+</div>
+
+
+<!-- REVEAL BUTTONS -->
+
+<div class="reveal-group">
+
+<button class="reveal" onclick="reveal('meaning')">Meaning (M)</button>
+
+<button class="reveal" onclick="reveal('memory')">Memory Tip (T)</button>
+
+<button class="reveal" onclick="reveal('synonym')">Synonym (S)</button>
+
+<button class="reveal" onclick="reveal('example')">Example (E)</button>
+
+</div>
+
+
+<!-- ANSWER BUTTONS -->
+
+<div class="answer-group">
+
+<button class="good" onclick="location.href='/known'">
+Known ✓
+</button>
+
+<button class="again" onclick="location.href='/again'">
+Again ↺
+</button>
+
+</div>
+
+
+<!-- UTILITY BUTTONS -->
+
+<div class="utility-group">
+
+<button onclick="location.href='/add'">
+Add Word ➕
+</button>
+
+<button onclick="location.href='/stats'">
+Stats 📊
+</button>
+
+<button onclick="location.href='/words'">
+Dictionary 📚
+</button>
+
+</div>
+
+
+<script>
+
+function reveal(id){
+    document.getElementById(id).style.display="block"
+}
+
+
+/* keyboard shortcuts */
+
+document.addEventListener("keydown", function(e){
+
+if(e.key=="m") reveal("meaning")
+
+if(e.key=="t") reveal("memory")
+
+if(e.key=="s") reveal("synonym")
+
+if(e.key=="e") reveal("example")
+
+})
+
+</script>
+
+
+</body>
+
+</html>

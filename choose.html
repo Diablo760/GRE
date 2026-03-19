@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Choose Letter</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #121212;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* Card */
+.container {
+    background: #1b1b1b;
+    padding: 30px 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+    text-align: center;
+}
+
+/* Title */
+h2 {
+    margin-bottom: 20px;
+    color: #d0d0d0;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(6, 70px);
+    gap: 12px;
+    justify-content: center;
+}
+
+/* Letter buttons */
+button {
+    height: 70px;
+    width: 70px;
+    font-size: 22px;
+    border: none;
+    border-radius: 12px;
+    background: #3a4a5a;   /* softer blue-gray */
+    color: #e6e6e6;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: #4a5d70;
+}
+
+/* Random button */
+.random {
+    margin-top: 20px;
+    width: 200px;
+    height: 55px;
+    font-size: 18px;
+    background: #8a6a3c;  /* muted orange */
+}
+
+.random:hover {
+    background: #a07a45;
+}
+
+a {
+    text-decoration: none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Choose Letter</h2>
+
+<div class="grid">
+
+{% for L in letters %}
+
+<a href="/set/{{L}}">
+<button>{{L}}</button>
+</a>
+
+{% endfor %}
+
+</div>
+
+<br>
+
+<a href="/set/random">
+<button class="random">Random Letter</button>
+</a>
+
+</div>
+
+</body>
+</html>
