@@ -1,0 +1,682 @@
+[
+  {
+    "word": "abstract",
+    "meaning": "existing as an idea rather than something physical or concrete",
+    "synonym": "theoretical",
+    "synonym_note": "Theoretical emphasizes ideas or concepts rather than practical or real-world things.",
+    "memory_tip": "Think of abstract art \u2014 shapes and ideas rather than real objects.",
+    "example": "The lecture explored abstract concepts like justice and freedom rather than specific laws.",
+    "interval": 8,
+    "next_review": 0
+  },
+  {
+    "word": "abstruse",
+    "meaning": "difficult to understand because of complexity",
+    "synonym": "esoteric",
+    "synonym_note": "Esoteric means difficult to understand because of exclusivity of information, whereas abstruse is difficult simply because it is complex.",
+    "memory_tip": "Abstruse sounds like 'abuse your brain' \u2014 the idea is so complex it hurts to understand.",
+    "example": "He explains even simple ideas in such an abstruse way that students leave more confused than before.",
+    "interval": 4,
+    "next_review": 0
+  },
+  {
+    "word": "accretion",
+    "meaning": "a gradual buildup or accumulation of something over time",
+    "synonym": "accumulation",
+    "synonym_note": "Accumulation is a general gathering of things, while accretion often implies a slow natural buildup layer by layer.",
+    "memory_tip": "Imagine a snowball slowly growing larger as more snow sticks to it.",
+    "example": "The island grew through the accretion of sand deposited by the river.",
+    "interval": 8,
+    "next_review": 0
+  },
+  {
+    "word": "adversary",
+    "meaning": "an opponent or enemy in a conflict",
+    "synonym": "foe",
+    "synonym_note": "Foe is a general enemy, while adversary often refers to someone actively opposing you in a contest or debate.",
+    "memory_tip": "Adversary sounds like 'adverse person' \u2014 someone against you.",
+    "example": "The chess champion defeated his long-time adversary.",
+    "interval": 4,
+    "next_review": 0
+  },
+  {
+    "word": "adverse",
+    "meaning": "harmful or unfavorable",
+    "synonym": "detrimental",
+    "synonym_note": "Detrimental emphasizes damage, while adverse often refers to unfavorable conditions.",
+    "memory_tip": "Adverse weather = bad weather.",
+    "example": "The project was delayed due to adverse conditions.",
+    "interval": 4,
+    "next_review": 1774091009.2173991
+  },
+  {
+    "word": "aesthetic",
+    "meaning": "concerned with beauty or artistic taste (visual appeal)",
+    "synonym": "artistic",
+    "synonym_note": "Artistic refers to creativity in art, while aesthetic focuses on appreciation of beauty or visual appeal.",
+    "memory_tip": "Aesthetic is often used when talking about beautiful design or pleasing visuals.",
+    "example": "The building was designed with a modern aesthetic.",
+    "interval": 8,
+    "next_review": 0
+  },
+  {
+    "word": "ambiguity",
+    "meaning": "uncertainty because something can be interpreted in more than one way (more than one meaning)",
+    "synonym": "vagueness",
+    "synonym_note": "Vagueness means lack of clarity, while ambiguity specifically means multiple possible meanings.",
+    "memory_tip": "Ambiguous = both meanings possible.",
+    "example": "The ambiguity in his statement confused the jury",
+    "interval": 8,
+    "next_review": 0
+  },
+  {
+    "word": "ambivalent",
+    "meaning": "having mixed or conflicting feelings about something",
+    "synonym": "conflicted",
+    "synonym_note": "Conflicted emphasizes emotional struggle, while ambivalent simply means holding opposing feelings.",
+    "memory_tip": "Ambi = both. Feeling both ways.",
+    "example": "The jury is still ambivalent about the defender's guilt",
+    "interval": 8,
+    "next_review": 0
+  },
+  {
+    "word": "amorphous",
+    "meaning": "Lacking clear shape/structure or definition",
+    "synonym": "formless",
+    "synonym_note": "Formless describes physical shape, while amorphous can refer to ideas, organizations, or structures lacking definition.",
+    "memory_tip": "A-morphous = without morphology (shape).",
+    "example": "The project began as an amorphous idea without clear direction.",
+    "interval": 4,
+    "next_review": 0
+  },
+  {
+    "word": "anachronistic",
+    "meaning": "belonging to a different time period, especially appearing outdated",
+    "synonym": "outdated",
+    "synonym_note": "Outdated simply means old-fashioned, while anachronistic specifically refers to something placed in the wrong historical time.",
+    "memory_tip": "Imagine a smartphone in ancient Rome \u2014 an anachronism.",
+    "example": "The knight wearing a wristwatch would be anachronistic.",
+    "interval": 8,
+    "next_review": 1774436594.5218072
+  },
+  {
+    "word": "anomalous",
+    "meaning": "deviating from what is normal or expected",
+    "synonym": "abnormal",
+    "synonym_note": "Abnormal means not typical, while anomalous often refers to a surprising exception to a pattern.",
+    "memory_tip": "Anomaly = something unusual in data.",
+    "example": "The scientist noticed an anomalous reading in the experiment.",
+    "interval": 4,
+    "next_review": 0
+  },
+  {
+    "word": "anticipated",
+    "meaning": "expected or predicted beforehand",
+    "synonym": "foreseen",
+    "synonym_note": "Foreseen emphasizes prediction, while anticipated can include expectation with preparation.",
+    "memory_tip": "Anticipate = see it coming.",
+    "example": "The company anticipated strong demand for the product.",
+    "interval": 16,
+    "next_review": 1775127775.164027
+  },
+  {
+    "word": "apparent",
+    "meaning": "clearly visible or understood",
+    "synonym": "evident",
+    "synonym_note": "Evident suggests clear proof, while apparent may only seem true at first glance.",
+    "memory_tip": "Apparent = appears obvious.",
+    "example": "Her disappointment was apparent from her expression.",
+    "interval": 4,
+    "next_review": 0
+  },
+  {
+    "word": "approbation",
+    "meaning": "approval or praise",
+    "synonym": "endorsement",
+    "synonym_note": "Endorsement is formal approval, while approbation often implies praise or admiration.",
+    "memory_tip": "Think 'approval' hidden inside approbation.",
+    "example": "The scientist received approbation from the academic community.",
+    "interval": 2,
+    "next_review": 0
+  },
+  {
+    "word": "arbitrary",
+    "meaning": "based on random choice rather than reason or system",
+    "synonym": "random",
+    "synonym_note": "Random is purely chance, while arbitrary can involve personal choice without justification.",
+    "memory_tip": "Arbitrary decisions = made without rules.",
+    "example": "The teacher\u2019s grading seemed arbitrary to the students.",
+    "interval": 4,
+    "next_review": 0
+  },
+  {
+    "word": "arcane",
+    "meaning": "understood by only a few; mysterious or obscure",
+    "synonym": "esoteric",
+    "synonym_note": "Esoteric emphasizes knowledge limited to a small group, while arcane suggests mysterious or ancient knowledge.",
+    "memory_tip": "Arcane knowledge sounds like ancient wizard knowledge.",
+    "example": "The professor specialized in arcane philosophical theories.",
+    "interval": 4,
+    "next_review": 1774090985.728522
+  },
+  {
+    "word": "archaic",
+    "meaning": "very old or outdated",
+    "synonym": "antiquated",
+    "synonym_note": "Antiquated means obsolete, while archaic often refers to very ancient language or customs.",
+    "memory_tip": "Archaic sounds like archaeology \u2014 very old.",
+    "example": "The text contained many archaic expressions.",
+    "interval": 4,
+    "next_review": 0
+  },
+  {
+    "word": "assertion",
+    "meaning": "a confident statement of belief",
+    "synonym": "claim",
+    "synonym_note": "Claim may require proof, while assertion emphasizes confidence regardless of evidence.",
+    "memory_tip": "Assert = state strongly.",
+    "example": "The lawyer was correct in his assertion that the ministry was lying",
+    "interval": 4,
+    "next_review": 0
+  },
+  {
+    "word": "assiduity",
+    "meaning": "carefull attention/effort or persistent hard work and diligence",
+    "synonym": "diligence",
+    "synonym_note": "Diligence means careful effort, while assiduity emphasizes consistent and tireless effort.",
+    "memory_tip": "Assiduity sounds like 'always doing duty'.",
+    "example": "He mastered complex subjects with great assiduity",
+    "interval": 16,
+    "next_review": 1775127801.750834
+  },
+  {
+    "word": "atypical",
+    "meaning": "not typical or unusual",
+    "synonym": "unconventional",
+    "synonym_note": "Unconventional implies breaking norms deliberately, while atypical simply means uncommon.",
+    "memory_tip": "A-typical = not typical.",
+    "example": "The weather pattern this year has been atypical.",
+    "interval": 4,
+    "next_review": 0
+  },
+  {
+    "word": "augment",
+    "meaning": "enlarge or increase (mostly tied to quantity)",
+    "synonym": "expand",
+    "synonym_note": "Expand means grow in size, while augment often means increase by adding something.",
+    "memory_tip": "Augment = add more.",
+    "example": "The company augmented its workforce during the busy season.",
+    "interval": 16,
+    "next_review": 1775127792.092679
+  },
+  {
+    "word": "austere",
+    "meaning": "severely strick in manner or attitude",
+    "synonym": "spartan",
+    "synonym_note": "Spartan emphasizes strict simplicity, while austere can also describe a serious or stern personality.",
+    "memory_tip": "Austere rooms = bare, minimal.",
+    "example": "The monk lived an austere life with few possessions.",
+    "interval": 4,
+    "next_review": 0
+  },
+  {
+    "word": "averse",
+    "meaning": "strong dislike to something",
+    "synonym": "reluctant",
+    "synonym_note": "Reluctant means hesitant, while averse implies strong dislike or opposition.",
+    "memory_tip": "Averse = against.",
+    "example": "Generally children are averse to broccoli",
+    "interval": 16,
+    "next_review": 1775127641.484176
+  },
+  {
+    "word": "belie",
+    "meaning": "to contradict or give a false impression",
+    "synonym": "misrepresent",
+    "synonym_note": "Misrepresent involves deliberate distortion, while belie often means unintentionally revealing the opposite.",
+    "memory_tip": "His calm face belied his anxiety.",
+    "example": "Her cheerful smile belied the sadness she felt.",
+    "interval": 2,
+    "next_review": 0
+  },
+  {
+    "word": "benign",
+    "meaning": "harmless or gentle",
+    "synonym": "harmless",
+    "synonym_note": "Harmless simply means not dangerous, while benign can also imply kindness or mildness.",
+    "memory_tip": "Benign tumor = not dangerous.",
+    "example": "The doctor assured him the tumor was benign.",
+    "interval": 8,
+    "next_review": 1774436587.224566
+  },
+  {
+    "word": "bolster",
+    "meaning": "to support or strengthen",
+    "synonym": "reinforce",
+    "synonym_note": "Reinforce implies making stronger structurally, while bolster often refers to supporting arguments or confidence.",
+    "memory_tip": "Bolster pillows support your back.",
+    "example": "The evidence helped bolster her argument.",
+    "interval": 16,
+    "next_review": 0
+  },
+  {
+    "word": "boon",
+    "meaning": "something helpful or beneficial",
+    "synonym": "benefit",
+    "synonym_note": "Benefit is general advantage, while boon implies something especially helpful or timely.",
+    "memory_tip": "A boon is like a lucky advantage.",
+    "example": "The new road was a boon to local businesses.",
+    "interval": 8,
+    "next_review": 0
+  },
+  {
+    "word": "brevity",
+    "meaning": "shortness of speech or writing",
+    "synonym": "conciseness",
+    "synonym_note": "Conciseness means brief and clear, while brevity emphasizes short length.",
+    "memory_tip": "Brief \u2192 brevity.",
+    "example": "The speech was praised for its brevity.",
+    "interval": 4,
+    "next_review": 1774090999.56925
+  },
+  {
+    "word": "camouflage",
+    "meaning": "to hide or disguise by blending into surroundings",
+    "synonym": "conceal",
+    "synonym_note": "Conceal means hide generally, while camouflage specifically involves blending into surroundings.",
+    "memory_tip": "Military camouflage uniforms.",
+    "example": "The insect uses color to camouflage itself.",
+    "interval": 128,
+    "next_review": 1784803110.151708
+  },
+  {
+    "word": "capricious",
+    "meaning": "subject to unpredictable changes",
+    "synonym": "whimsical",
+    "synonym_note": "Whimsical suggests playful unpredictability, while capricious often implies unstable or unreliable behavior.",
+    "memory_tip": "Capricious decisions change suddenly.",
+    "example": "The manager\u2019s capricious decisions frustrated employees.",
+    "interval": 2048,
+    "next_review": 1950691181.800544
+  },
+  {
+    "word": "Cavalier",
+    "meaning": "showing a lack of concern; dismissive or careless about something important",
+    "synonym": "nonchalant",
+    "synonym_note": "Nonchalant means casually unconcerned, while cavalier often implies being irresponsibly dismissive about something serious.",
+    "memory_tip": "Imagine a careless knight ('cavalry') who ignores important problems \u2014 that careless attitude is cavalier.",
+    "example": "The manager was cavalier about the security risks, which later caused major problems.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "circuitous",
+    "meaning": "not direct; taking a long and indirect route",
+    "synonym": "roundabout",
+    "synonym_note": "Roundabout means indirect in path or explanation, while circuitous often implies unnecessarily long or complicated.",
+    "memory_tip": "Circuit \u2192 going in circles \u2192 not straight \u2192 circuitous means indirect.",
+    "example": "He gave a circuitous explanation instead of answering the question directly.",
+    "interval": 512,
+    "next_review": 1817980782.2807329
+  },
+  {
+    "word": "Circumspect",
+    "meaning": "careful not to take risk; considering all possible consequences",
+    "synonym": "cautious",
+    "synonym_note": "Cautious means careful to avoid danger, while circumspect implies careful consideration before acting or speaking.",
+    "memory_tip": "Circum = around, spect = look \u2192 look around carefully before acting \u2192 circumspect.",
+    "example": "She was circumspect in her comments, choosing her words very carefully.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "circumvent",
+    "meaning": "to avoid or get around something, especially a rule, problem, or obstacle, often in a clever way",
+    "synonym": "bypass",
+    "synonym_note": "Bypass means go around something physically or procedurally, while circumvent often implies cleverly avoiding a rule or restriction.",
+    "memory_tip": "Circum = around \u2192 vent = go \u2192 go around a rule \u2192 circumvent.",
+    "example": "They tried to circumvent the law by using a loophole.",
+    "interval": 32,
+    "next_review": 1776508743.86205
+  },
+  {
+    "word": "clandestine",
+    "meaning": "kept secret or done secretly, especially to hide something illegal or improper",
+    "synonym": "covert",
+    "synonym_note": "Covert means hidden or secret, often for strategic purposes, while clandestine emphasizes secrecy to avoid being noticed or caught.",
+    "memory_tip": "Clandestine sounds like 'hidden in the land' \u2192 something done secretly.",
+    "example": "They held clandestine meetings to plan the rebellion.",
+    "interval": 8,
+    "next_review": 1774435124.791507
+  },
+  {
+    "word": "compelling",
+    "meaning": "\"very convincing or powerful; able to force belief or action\"",
+    "synonym": "persuasive",
+    "synonym_note": "Persuasive means able to convince someone, while compelling suggests a stronger force that makes something hard to resist or ignore.",
+    "memory_tip": "Compel = force \u2192 compelling = so strong it forces you to believe.",
+    "example": "The scientist presented compelling evidence to support the theory",
+    "interval": 16,
+    "next_review": 1775126371.8577092
+  },
+  {
+    "word": "conciliatory",
+    "meaning": "Intended to show you care about the feelings or opinion of someone who is angry or upset with you",
+    "synonym": "pacifying/consoling",
+    "synonym_note": "Pacifying means calming someone down, while conciliatory means trying to restore a friendly relationship after conflict.",
+    "memory_tip": "Conciliate = make friends again \u2192 conciliatory = trying to make peace",
+    "example": "He made a conciliatory gesture to end the argument.",
+    "interval": 16,
+    "next_review": 1775126320.058162
+  },
+  {
+    "word": "confound",
+    "meaning": "to confuse or surprise someone so they cannot think clearly; to prove something wrong",
+    "synonym": "bewilder",
+    "synonym_note": "Bewilder means to confuse someone mentally, while confound can also mean to defeat expectations or prove a theory wrong.",
+    "memory_tip": "on + found \u2192 mixed together \u2192 confound = thoughts mixed up = confused",
+    "example": "The results confounded the researchers because they were completely unexpected.",
+    "interval": 128,
+    "next_review": 1784803181.3193269
+  },
+  {
+    "word": "conscientious",
+    "meaning": "careful, responsible, and hardworking; wanting to do something correctly",
+    "synonym": "diligent",
+    "synonym_note": "Diligent means hardworking, while conscientious also includes being careful and having a strong sense of duty.",
+    "memory_tip": "Conscience \u2192 inner voice \u2192 conscientious = doing things carefully because your conscience says so",
+    "example": "She is a conscientious student who always checks her work twice.",
+    "interval": 64,
+    "next_review": 1779273528.92752
+  },
+  {
+    "word": "consensus",
+    "meaning": "general agreement among a group of people",
+    "synonym": "agreement",
+    "synonym_note": "Agreement can be between a few people, while consensus usually means most or all people in a group agree.",
+    "memory_tip": "Census counts everyone \u2192 consensus = everyone agrees",
+    "example": "The team reached a consensus after discussing the problem for hours.",
+    "interval": 128,
+    "next_review": 1784803109.3546062
+  },
+  {
+    "word": "consequential",
+    "meaning": "important; having significant results or effects",
+    "synonym": "significant",
+    "synonym_note": "Significant means important, while consequential emphasizes that something has serious results or consequences.",
+    "memory_tip": "Consequence \u2192 result \u2192 consequential = something that leads to important results",
+    "example": "This decision is consequential and will affect the future of the company.",
+    "interval": 128,
+    "next_review": 1784803133.6271622
+  },
+  {
+    "word": "conspicuous",
+    "meaning": "easily noticed; clearly visible; attracting attention",
+    "synonym": "noticeable",
+    "synonym_note": "Noticeable means easy to see, while conspicuous often suggests something stands out in a way that draws attention immediately.",
+    "memory_tip": "Con + spy \u2192 easy to spy \u2192 conspicuous = easy to notice",
+    "example": "He wore a conspicuous red jacket that everyone could see from far away.",
+    "interval": 64,
+    "next_review": 1779273499.569946
+  },
+  {
+    "word": "convoluted",
+    "meaning": "to form into a twisted shape / very complicated and difficult to understand",
+    "synonym": "complex",
+    "synonym_note": "Complex means complicated, while convoluted suggests something is complicated in a twisted or unnecessarily confusing way.",
+    "memory_tip": "Coil / revolve \u2192 twisted \u2192 convoluted = twisted and hard to follow",
+    "example": "The movie had a convoluted plot that was hard to follow.",
+    "interval": 32,
+    "next_review": 1776508734.768627
+  },
+  {
+    "word": "corroborate",
+    "meaning": "to confirm or support a statement with evidence",
+    "synonym": "verify",
+    "synonym_note": "Verify means to check if something is true, while corroborate means to support it using additional evidence or proof.",
+    "memory_tip": "Co + robot \u2192 robot agrees with you \u2192 corroborate = supports your claim",
+    "example": "The witness was able to corroborate his story with video evidence.",
+    "interval": 32,
+    "next_review": 1776508780.869498
+  },
+  {
+    "word": "coy",
+    "meaning": "shy in a playful or teasing way; pretending to be shy or modest",
+    "synonym": "bashful",
+    "synonym_note": "Bashful means naturally shy, while coy often means pretending to be shy in a playful or flirtatious way.",
+    "memory_tip": "Coy sounds like 'shy' \u2192 coy = acting shy on purpose",
+    "example": "She gave a coy smile instead of answering the question directly.",
+    "interval": 16,
+    "next_review": 1775126303.785242
+  },
+  {
+    "word": "crust",
+    "meaning": "a hard outer layer; the outer covering of something, especially bread, earth, or snow",
+    "synonym": "shell",
+    "synonym_note": "Shell is any outer covering, while crust usually means a hard outer layer formed on the surface.",
+    "memory_tip": "Bread crust \u2192 hard outside \u2192 crust = hard outer layer",
+    "example": "The earth's crust is much thinner than the inner layers.",
+    "interval": 128,
+    "next_review": 1784803180.3573
+  },
+  {
+    "word": "cumulative",
+    "meaning": "increasing by addition over time; formed by adding together",
+    "synonym": "accumulated",
+    "synonym_note": "Accumulated means gathered over time, while cumulative emphasizes gradual increase by repeated additions.",
+    "memory_tip": "Cumulus clouds pile up \u2192 cumulative = things piling up over time",
+    "example": "The cumulative effect of small mistakes caused the project to fail.",
+    "interval": 32,
+    "next_review": 1776508717.5215821
+  },
+  {
+    "word": "cursory",
+    "meaning": "done quickly and without careful attention; trying to get it out of the way",
+    "synonym": "superficial",
+    "synonym_note": "Superficial means not deep or detailed, while cursory specifically means done quickly without much care.",
+    "memory_tip": "Cursor moves quickly on screen \u2192 cursory = quick look",
+    "example": "He gave the report only a cursory glance before signing it.",
+    "interval": 32,
+    "next_review": 1776508746.161896
+  },
+  {
+    "word": "cynical",
+    "meaning": "believing that people are motivated only by selfishness; distrustful of others' sincerity",
+    "synonym": "skeptical",
+    "synonym_note": "Skeptical means doubtful, while cynical means believing people act only for selfish reasons.",
+    "memory_tip": "Cynic thinks everyone is selfish \u2192 cynical = distrustful of motives",
+    "example": "He was cynical about the politician's promise to help the poor.",
+    "interval": 512,
+    "next_review": 1817980740.106315
+  },
+  {
+    "word": "Daunting",
+    "meaning": "appearing difficult or frightening in a way that makes you feel less confident",
+    "synonym": "intimidating",
+    "synonym_note": "Intimidating means making you feel afraid or nervous, while daunting suggests something looks so difficult that it discourages you.",
+    "memory_tip": "Daunt = make someone lose courage \u2192 daunting = makes you feel not confident",
+    "example": "Climbing the mountain looked like a daunting task.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "Dearth",
+    "meaning": "a lack or shortage of something",
+    "synonym": "scarcity",
+    "synonym_note": "Scarcity means not enough supply, while dearth often emphasizes an unusual or serious lack.",
+    "memory_tip": "Dearth sounds like dirt \u2192 empty land \u2192 dearth = nothing there = shortage",
+    "example": "There is a dearth of good research on this topic.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "deceptive",
+    "meaning": "misleading; giving a false impression; causing someone to believe something that is not true",
+    "synonym": "misleading",
+    "synonym_note": "Misleading means giving the wrong idea, while deceptive usually implies intentional trickery or making something appear different from reality.",
+    "memory_tip": "Deceive = trick \u2192 deceptive = looks true but is not",
+    "example": "The calm weather was deceptive, and the storm arrived suddenly.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "defensible",
+    "meaning": "able to be justified or supported with good reasons; capable of being defended",
+    "synonym": "justifiable",
+    "synonym_note": "Justifiable means able to be shown as right, while defensible emphasizes that something can be protected or argued for against criticism.",
+    "memory_tip": "Defend \u2192 protect \u2192 defensible = can be defended with reasons",
+    "example": "His decision was defensible given the lack of information at the time.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "deliberate",
+    "meaning": "done intentionally and carefully; done on purpose after thinking",
+    "synonym": "intentional",
+    "synonym_note": "Intentional means done on purpose, while deliberate also suggests careful thought before acting.",
+    "memory_tip": "Deliberate \u2192 debate in your mind \u2192 think first \u2192 then act",
+    "example": "The mistake was not accidental; it was a deliberate act.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "demeanour",
+    "meaning": "a person's outward behavior or appearance; the way someone acts",
+    "synonym": "conduct",
+    "synonym_note": "Conduct refers to behavior in general, while demeanour specifically refers to outward manner or the way someone presents themselves.",
+    "memory_tip": "Mean + manner \u2192 how someone behaves \u2192 demeanour = outward behavior",
+    "example": "His calm demeanour made everyone feel relaxed.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "derived",
+    "meaning": "obtained or developed from another source",
+    "synonym": "obtained",
+    "synonym_note": "Obtained means received or gotten, while derived means something comes from a particular origin or source.",
+    "memory_tip": "Derive \u2192 drive from \u2192 comes from somewhere \u2192 derived = taken from source",
+    "example": "Many English words are derived from Latin.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "detrimental",
+    "meaning": "harmful; causing damage or bad effects",
+    "synonym": "harmful",
+    "synonym_note": "Harmful means causing damage, while detrimental often refers to something that negatively affects progress, health, or success.",
+    "memory_tip": "Detract = take away \u2192 detrimental = takes away from good \u2192 harmful",
+    "example": "Lack of sleep can be detrimental to your health.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "devoid",
+    "meaning": "completely lacking something; empty of",
+    "synonym": "bereft",
+    "synonym_note": "Bereft means deprived of something, often emotionally, while devoid means completely empty or without something.",
+    "memory_tip": "De + void \u2192 void = empty \u2192 devoid = empty of something",
+    "example": "The desert was devoid of life.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "diffident",
+    "meaning": "lacking confidence; shy because of self-doubt",
+    "synonym": "timid",
+    "synonym_note": "Timid suggests fearfulness, while diffident specifically means shy due to lack of confidence in oneself.",
+    "memory_tip": "Timid suggests fearfulness, while diffident specifically means shy due to lack of confidence in oneself.",
+    "example": "He was diffident during the interview and spoke very softly.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "discretion",
+    "meaning": "careful judgment about what to say or do; ability to avoid causing offense or revealing secrets",
+    "synonym": "prudence",
+    "synonym_note": "Prudence means wise decision-making in general, while discretion often refers to being careful, tactful, or secretive in sensitive situations.",
+    "memory_tip": "Discretion \u2192 secret \u2192 keeping things quiet needs discretion.",
+    "example": "The manager handled the complaint with great discretion.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "disdain",
+    "meaning": "a feeling of strong disrespect or scorn toward someone or something considered unworthy",
+    "synonym": "contempt",
+    "synonym_note": "Contempt is stronger and more openly hostile, while disdain can be quieter but still shows deep disrespect.",
+    "memory_tip": "Disdain \u2192 dis + gain \u2192 you don\u2019t even want to gain from them because you think they\u2019re beneath you.",
+    "example": "She looked at the messy room with clear disdain.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "disingenuous",
+    "meaning": "not honest or sincere; pretending to be innocent or truthful",
+    "synonym": "insincere",
+    "synonym_note": "Insincere means not genuine in general, while disingenuous often means falsely appearing innocent or truthful to mislead others.",
+    "memory_tip": "Dis-ingenuous \u2192 not genuine \u2192 pretending to be real but actually fake.",
+    "example": "His apology sounded disingenuous and no one believed him.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "disparate",
+    "meaning": "very different in kind; not able to be compared",
+    "synonym": "dissimilar",
+    "synonym_note": "Dissimilar means not alike, while disparate often suggests completely different types that do not belong together.",
+    "memory_tip": "Disparate \u2192 separate \u2192 things that are separate and very different.",
+    "example": "The team was made up of people from disparate backgrounds.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "disseminate",
+    "meaning": "to spread information, ideas, or knowledge widely",
+    "synonym": "circulate",
+    "synonym_note": "Circulate means to pass around, while disseminate often means spreading something widely and systematically, especially information.",
+    "memory_tip": "Dis-seminate \u2192 seed \u2192 like spreading seeds everywhere \u2192 spreading information.",
+    "example": "The internet helps disseminate news very quickly.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "distort",
+    "meaning": "to twist or change something out of its true shape, meaning, or condition",
+    "synonym": "warp",
+    "synonym_note": "Warp usually refers to physical bending, while distort can refer to both physical shape and the meaning of information.",
+    "memory_tip": "Distort \u2192 dis + tort (twist) \u2192 twist something the wrong way.",
+    "example": "The story was distorted as it passed from person to person.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "diverse",
+    "meaning": "showing a lot of variety; including many different types",
+    "synonym": "varied",
+    "synonym_note": "Varied means different in general, while diverse often emphasizes many different kinds existing together.",
+    "memory_tip": "Diverse \u2192 different \u2192 many different types together.",
+    "example": "The city has a diverse population from many cultures.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "dubious",
+    "meaning": "not certain; doubtful or not trustworthy",
+    "synonym": "skeptical",
+    "synonym_note": "Skeptical describes a person's attitude of doubt, while dubious can describe both doubt and something that seems suspicious or unreliable.",
+    "memory_tip": "Dubious \u2192 double \u2192 not sure, two minds, doubtful.",
+    "example": "She was dubious about the truth of the rumor.",
+    "interval": 1,
+    "next_review": 0
+  },
+  {
+    "word": "duplicity",
+    "meaning": "deceitfulness; acting in two different ways to hide the truth",
+    "synonym": "deception",
+    "synonym_note": "Deception means misleading in general, while duplicity specifically suggests double-dealing or having two hidden intentions.",
+    "memory_tip": "Duplicity \u2192 duplicate \u2192 two faces, two intentions.",
+    "example": "His duplicity was revealed when both sides discovered he had lied to them.",
+    "interval": 1,
+    "next_review": 0
+  }
+]
